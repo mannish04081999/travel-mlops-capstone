@@ -77,7 +77,7 @@ with DAG(
             f"cd {PROJECT_DIR} && "
             "docker build -t $DOCKER_USER/flight-price-api:latest . && "
             "docker push $DOCKER_USER/flight-price-api:latest && "
-            "kubectl rollout restart deployment/flight-price-api"
+            "kubectl set image deployment/flight-price-api flight-price-api=$DOCKER_USER/flight-price-api:latest && kubectl rollout restart deployment/flight-price-api"
         ),
     )
 
