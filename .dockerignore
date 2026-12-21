@@ -1,0 +1,11 @@
+data/
+notebooks/
+mlruns/
+airflow/
+k8s/
+docs/
+tests/
+streamlit_app/
+.git/
+__pycache__/
+*.pyc

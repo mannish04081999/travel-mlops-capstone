@@ -1,0 +1,9 @@
+# Everything else: notebooks, training with MLflow, Streamlit app and tests
+-r requirements.txt
+mlflow
+streamlit
+requests
+matplotlib
+seaborn
+scipy
+pytest

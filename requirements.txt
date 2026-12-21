@@ -1,0 +1,7 @@
+# Packages needed by the Flask API (installed in the Docker image)
+flask==3.1.3
+gunicorn==23.0.0
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+joblib==1.6.0
